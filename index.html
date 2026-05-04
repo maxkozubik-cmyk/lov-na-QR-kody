@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Ověření kódu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        input {
+            padding: 10px;
+            font-size: 16px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        #vysledek {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Zadej kód</h1>
+    <input type="text" id="kod" placeholder="Zadej kód">
+    <br><br>
+    <button onclick="overitKod()">Ověřit</button>
+
+    <div id="vysledek"></div>
+
+    <script>
+        function overitKod() {
+            let zadanyKod = document.getElementById("kod").value;
+            let vysledek = document.getElementById("vysledek");
+
+            if (zadanyKod === "William Shakespear") {
+                vysledek.textContent = "Gratulace! Vyhrál jsi, pošleme klíčenku 🎉";
+                vysledek.style.color = "green";
+            } else {
+                vysledek.textContent = "Špatný kód, zkus to znovu.";
+                vysledek.style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+</html>
